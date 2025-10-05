@@ -1,0 +1,176 @@
+/* ===== Pastel Pink-Biru Style ===== */
+:root {
+  --pink: #ffd6e8;
+  --blue: #c5e4ff;
+  --text-dark: #333;
+  --bg: #fdfdff;
+  --accent: #ff8fcf;
+  --accent2: #9dd6ff;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, var(--blue), var(--pink));
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  color: var(--text-dark);
+}
+
+.container {
+  background: var(--bg);
+  padding: 2rem 2.5rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+header h1 {
+  margin: 0;
+  font-weight: 600;
+  color: #444;
+}
+
+header p {
+  color: #666;
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  margin: 1.5rem 0 0.5rem;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 10px;
+  border: 1.5px solid #ddd;
+  font-size: 1rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 10px rgba(255, 143, 207, 0.3);
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 1.2rem;
+}
+
+button {
+  padding: 0.7rem 1.4rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.primary {
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  color: white;
+  box-shadow: 0 5px 15px rgba(255, 143, 207, 0.2);
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 143, 207, 0.35);
+}
+
+.secondary {
+  background: white;
+  color: #666;
+  border: 1.5px solid #ddd;
+}
+
+.secondary:hover {
+  background: #fafafa;
+}
+
+.error {
+  color: #ff6b6b;
+  font-size: 0.9rem;
+  margin-top: 0.8rem;
+  display: none;
+}
+
+.hasil {
+  display: none;
+  margin-top: 1.8rem;
+  justify-content: center;
+  gap: 1rem;
+  animation: slideUp 0.6s ease forwards;
+}
+
+.hasil.show {
+  display: flex;
+}
+
+.box {
+  background: linear-gradient(180deg, #fff, #f8f8f8);
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 1rem 0.8rem;
+  min-width: 90px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-3px);
+}
+
+.box h2 {
+  margin: 0;
+  color: #444;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.box span {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+footer {
+  margin-top: 1.6rem;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .container {
+    padding: 1.5rem;
+  }
+  .box {
+    min-width: 80px;
+    padding: 0.8rem;
+  }
+}

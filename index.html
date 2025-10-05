@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator Umur</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Kalkulator Umur</h1>
+      <p></p>
+    </header>
+
+    <main>
+      <label for="dob">Masukkan Tanggal Lahir (dd/mm/yyyy)</label>
+      <input type="text" id="dob" placeholder="cth: 05/10/2000">
+      <div class="buttons">
+        <button id="btnHitung" class="primary">Hitung</button>
+        <button id="btnReset" class="secondary">Reset</button>
+      </div>
+
+      <p id="error" class="error"></p>
+
+      <div id="hasil" class="hasil">
+        <div class="box">
+          <h2 id="tahun"></h2>
+          <span>Tahun</span>
+        </div>
+        <div class="box">
+          <h2 id="bulan"></h2>
+          <span>Bulan</span>
+        </div>
+        <div class="box">
+          <h2 id="hari"></h2>
+          <span>Hari</span>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>💫 Copyright 2025 
+        | Raia Haikal Rabbani</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
